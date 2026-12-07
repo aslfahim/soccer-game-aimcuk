@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monsoon Cup — Rain Soccer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #071018; height: 100%; overflow: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: sans-serif; }
+  #wrap { position: relative; width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #0b1c26; }
+  #help { position: absolute; left: 50%; transform: translateX(-50%); bottom: 4px; max-width: 94%; background: rgba(8,20,28,0.82); border-radius: 8px; color: #94a3b8; font-size: 12px; text-align: center; padding: 4px 10px; line-height: 1.4; }
+  #help b { color: #e2e8f0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help"><b>Monsoon Cup — Rain Soccer.</b> You are the ringed Mariner.
+    WASD move &middot; <b>SPACE</b> shoot &middot; <b>X</b>/click pass &middot;
+    <b>C</b> slide &middot; <b>SHIFT</b> sprint &middot; <b>R</b> restart &middot; <b>M</b> mute.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
